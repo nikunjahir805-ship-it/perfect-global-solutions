@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+/* 60-30-10 colour rule. Change colours here only. */
+@theme {
+  --color-paper: #ffffff;    /* 60% - page and card background */
+  --color-primary: #0047f7; /* 30% - nav, banners, icons, buttons */
+  --color-accent: #0a1f5c;  /* 10% - headings and emphasis */
+  --color-tint: #eef4ff;    /* light shade of primary */
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+}
+
+body {
+  @apply bg-paper font-sans text-accent antialiased;
+}
